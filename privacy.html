@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#174b3b">
+<title>حریم خصوصی | کتابستان</title>
+<meta name="description" content="سیاست حریم خصوصی کتابستان — چطور اطلاعات شما را جمع‌آوری و محافظت می‌کنیم. ساخته مامون ولیزاده.">
+<meta name="author" content="مامون ولیزاده">
+<link rel="canonical" href="https://YOUR_DOMAIN/privacy.html">
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--green:#174b3b;--green2:#23634d;--cream:#f7f3e9;--paper:#fffdf7;--ink:#282d27;--muted:#77786f;--gold:#b58a45;--line:#e9e2d4;--shadow:0 12px 32px #29433312;--bg:#f7f3e9;--text:#282d27;}
+[data-theme="dark"]{--green:#2d7a5f;--green2:#3a9675;--cream:#141a17;--paper:#1c2420;--ink:#e8ece9;--muted:#8a938d;--gold:#d4a960;--line:#2a342e;--shadow:0 12px 32px #00000040;--bg:#141a17;--text:#e8ece9;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8}
+header{background:var(--green);color:#fff;padding:22px max(calc((100% - 800px)/2),20px);display:flex;align-items:center;justify-content:space-between;gap:12px}
+header a{color:#fff;text-decoration:none}
+header strong{font-size:20px;display:inline-flex;align-items:center;gap:8px}
+.logo-mini{width:36px;height:36px;border-radius:50%;overflow:hidden;border:2px solid #f0d49c55}
+.logo-mini img{width:100%;height:100%;object-fit:cover;display:block}
+main{max-width:800px;margin:28px auto;padding:0 20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow);margin-bottom:18px}
+h1,h2,h3{color:var(--green)}
+h1{margin-top:0;font-size:26px}
+h2{margin-top:28px;font-size:20px}
+h3{margin-top:18px;font-size:15px}
+p,li{line-height:2.2;font-size:14px;color:var(--text)}
+.muted{color:var(--muted)}
+a{color:var(--green2)}
+ul{padding-right:20px}
+.updated{font-size:12px;color:var(--muted);padding:12px;background:var(--paper);border-radius:10px;margin-bottom:18px}
+.back-btn{display:inline-block;padding:10px 16px;background:var(--green);color:#fff;text-decoration:none;border-radius:10px;font-size:13px;margin-top:14px}
+.theme-toggle{position:fixed;top:20px;left:20px;border:1px solid var(--line);background:var(--paper);color:var(--text);width:40px;height:40px;border-radius:50%;font-size:16px;cursor:pointer;z-index:10}
+footer{text-align:center;padding:20px;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<button class="theme-toggle" onclick="toggleTheme()" aria-label="تغییر تم">🌙</button>
+<header>
+  <div><strong><div class="logo-mini"><img src="logo.png" alt="کتابستان" onerror="this.style.display='none'"></div> کتابستان</strong></div>
+  <a href="index.html">← بازگشت به کتابخانه</a>
+</header>
+<main>
+  <div class="updated">📅 آخرین به‌روزرسانی: <span id="updatedDate"></span></div>
+  <div class="card">
+    <h1>🔒 سیاست حریم خصوصی</h1>
+    <p class="muted">
+      کتابستان به حریم خصوصی شما احترام می‌گذارد. این سند توضیح می‌دهد چه اطلاعاتی جمع‌آوری می‌کنیم، چطور استفاده می‌کنیم و چطور محافظت می‌کنیم.
+    </p>
+
+    <h2>1. اطلاعاتی که جمع‌آوری می‌کنیم</h2>
+    <h3>اطلاعاتی که شما ارائه می‌دهید:</h3>
+    <ul>
+      <li><strong>ایمیل:</strong> برای ورود و ثبت‌نام</li>
+      <li><strong>نام:</strong> برای نمایش در نظرات و پروفایل</li>
+      <li><strong>رمز عبور:</strong> به‌صورت رمزنگاری‌شده ذخیره می‌شود</li>
+      <li><strong>نظرات و درخواست‌های کتاب:</strong> برای نمایش عمومی</li>
+    </ul>
+    <h3>اطلاعاتی که خودکار جمع‌آوری می‌شوند:</h3>
+    <ul>
+      <li><strong>پیشرفت مطالعه:</strong> آخرین صفحه‌ای که خوانده‌اید</li>
+      <li><strong>کتاب‌های مورد علاقه:</strong> برای نمایش در پروفایل</li>
+      <li><strong>نشانک‌ها:</strong> برای ادامه مطالعه</li>
+      <li><strong>آمار استفاده:</strong> از طریق Google Analytics (به‌صورت ناشناس)</li>
+    </ul>
+
+    <h2>2. چطور از اطلاعات استفاده می‌کنیم</h2>
+    <ul>
+      <li>✅ ورود به حساب کاربری</li>
+      <li>✅ نمایش نظرات و درخواست‌های شما</li>
+      <li>✅ ذخیره پیشرفت مطالعه</li>
+      <li>✅ نمایش کتاب‌های مورد علاقه</li>
+      <li>✅ بهبود تجربه کاربری</li>
+      <li>✅ اطلاع‌رسانی کتاب‌های جدید</li>
+      <li>❌ <strong>هرگز</strong> اطلاعات شما را نمی‌فروشیم</li>
+      <li>❌ <strong>هرگز</strong> اطلاعات شما را با شخص سوم به اشتراک نمی‌گذاریم</li>
+    </ul>
+
+    <h2>3. امنیت اطلاعات</h2>
+    <ul>
+      <li>🔒 <strong>Firebase Authentication:</strong> برای مدیریت امن حساب‌ها</li>
+      <li>🔒 <strong>Firestore Rules:</strong> فقط شما به اطلاعات خودتان دسترسی دارید</li>
+      <li>🔒 <strong>HTTPS:</strong> تمام ارتباطات رمزنگاری‌شده</li>
+      <li>🔒 <strong>Supabase Storage:</strong> برای فایل‌های PDF و جلد کتاب‌ها</li>
+    </ul>
+
+    <h2>4. کوکی‌ها و Analytics</h2>
+    <p>
+      ما از <strong>Google Analytics</strong> برای بهبود تجربه کاربری استفاده می‌کنیم. این سرویس اطلاعات ناشناس (مانند صفحه‌های بازدیدشده، مدت زمان، نوع دستگاه) جمع‌آوری می‌کند.
+    </p>
+    <p class="muted">
+      می‌توانید با استفاده از افزونه‌های مرورگر (مثل Google Analytics Opt-out) این ردیابی را غیرفعال کنید.
+    </p>
+
+    <h2>5. حقوق شما</h2>
+    <ul>
+      <li>📖 <strong>دسترسی:</strong> می‌توانید اطلاعات خود را مشاهده کنید</li>
+      <li>✏️ <strong>ویرایش:</strong> می‌توانید نام و اطلاعات خود را تغییر دهید</li>
+      <li>🗑️ <strong>حذف:</strong> می‌توانید حساب خود را حذف کنید</li>
+      <li>📤 <strong>دریافت:</strong> می‌توانید درخواست دریافت کپی اطلاعات کنید</li>
+    </ul>
+
+    <h2>6. اطلاعات کودکان</h2>
+    <p>
+      کتابستان برای کودکان زیر ۱۳ سال طراحی نشده است. اگر متوجه شدیم حساب کاربری بدون اجازه والدین ساخته شده، آن را حذف می‌کنیم.
+    </p>
+
+    <h2>7. تغییرات در این سیاست</h2>
+    <p>
+      ممکن است این سیاست را به‌روز کنیم. تغییرات مهم از طریق اعلان‌ها اطلاع‌رسانی می‌شود.
+    </p>
+
+    <h2>8. تماس با ما</h2>
+    <p>
+      برای هرگونه سؤال درباره حریم خصوصی:
+      <br>
+      📧 ایمیل: <a href="mailto:walizadamamoon@gmail.com">walizadamamoon@gmail.com</a>
+      <br>
+      👨‍💻 سازنده: <strong>مامون ولیزاده</strong>
+    </p>
+
+    <a href="index.html" class="back-btn">← بازگشت به کتابخانه</a>
+  </div>
+</main>
+<footer>ساخته شده با ❤️ توسط <strong>مامون ولیزاده</strong></footer>
+<script>
+function toggleTheme(){const cur=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',cur);localStorage.setItem('ketabestanTheme',cur);document.querySelector('.theme-toggle').textContent=cur==='dark'?'☀️':'🌙';}
+(function(){const saved=localStorage.getItem('ketabestanTheme')||'light';document.documentElement.setAttribute('data-theme',saved);document.querySelector('.theme-toggle').textContent=saved==='dark'?'☀️':'🌙';})();
+document.getElementById('updatedDate').textContent=new Intl.DateTimeFormat('fa-IR',{year:'numeric',month:'long',day:'numeric'}).format(new Date());
+</script>
+</body>
+</html>
